@@ -1,0 +1,19 @@
+MC TECHNOLOGIE — ÉTAT DU PROJET
+
+PRÊT DANS CE PAQUET
+- Application responsive de vœux
+- PWA et cache hors ligne après première visite
+- En-têtes HTTP de sécurité
+- Endpoint de diagnostic /api/health
+- Schéma initial Cloudflare D1 pour comptes, défis de vérification, connexions sociales et journal d'audit
+- Guide de déploiement
+
+NON ACTIVÉ / NON CONFIGURÉ
+- Inscription et connexion réelles par e-mail/SMS
+- Envoi de codes OTP
+- Sessions sécurisées côté serveur
+- OAuth réel et tokens des six réseaux
+- Publication automatique sur les réseaux
+- Anti-abus complet (Turnstile, rate limiting serveur, surveillance)
+
+Ne pas annoncer la plateforme comme « complète et sécurisée » avant réalisation et audit de ces fonctions.

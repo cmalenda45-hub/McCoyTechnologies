@@ -1,0 +1,9 @@
+name = "mc-technologie-noel-2027"
+compatibility_date = "2026-12-19"
+pages_build_output_dir = "."
+
+# Après création de la base D1, décommentez et remplacez database_id.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "mc-technologie-users"
+# database_id = "REMPLACER_PAR_ID_D1"
