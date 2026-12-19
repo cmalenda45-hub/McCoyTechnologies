@@ -1,0 +1,15 @@
+MC TECHNOLOGIE — NOËL & BONNE ANNÉE 2027
+
+CONTENU
+- index.html : application responsive
+- manifest.webmanifest : métadonnées d'installation
+- sw.js : cache hors ligne après la première visite
+
+TEST RAPIDE
+Ouvrez index.html dans un navigateur moderne. Les vœux fonctionnent localement.
+
+POUR OBTENIR UN LIEN PUBLIC À PARTAGER
+Le fichier ZIP n'est pas un hébergement Internet. Décompressez ce dossier puis publiez son contenu sur un hébergeur statique HTTPS, par exemple GitHub Pages ou Netlify Drop. Le lien HTTPS fourni par l'hébergeur sera celui à envoyer aux amis. Le mode installable et le cache hors ligne fonctionnent lorsque le site est servi en HTTPS (ou localhost).
+
+LANGUES
+Modèles intégrés : français, lingala, anglais, portugais, espagnol, swahili, arabe et allemand. Ce prototype ne traduit pas automatiquement toute langue inconnue et ne dispose pas d'un chatbot IA connecté. Les modèles peuvent être enrichis ou reliés à une API de traduction/IA dans une version serveur.
